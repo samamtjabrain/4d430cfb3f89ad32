@@ -1,0 +1,148 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.22,0:00:10.72,Default,,0,0,0,,{\i1}[theme music playing]{\i0}
+Dialogue: 0,0:00:34.35,0:00:36.64,Default,,0,0,0,,{\i1}[hip-hop song playing]{\i0}
+Dialogue: 0,0:00:40.14,0:00:42.39,Default,,0,0,0,,{\i1}♪ Now I got it boomin'{\i0}\N{\i1}Now I got it boomin' ♪{\i0}
+Dialogue: 0,0:00:42.47,0:00:45.01,Default,,0,0,0,,{\i1}♪ The way that I be movin'{\i0}\N{\i1}Boy, I can't be human ♪{\i0}
+Dialogue: 0,0:00:45.10,0:00:47.31,Default,,0,0,0,,{\i1}♪ Shorty bought a Gucci{\i0}\N{\i1}But I bought a Louis ♪{\i0}
+Dialogue: 0,0:00:47.39,0:00:49.97,Default,,0,0,0,,{\i1}-♪ Yeah, asked her why she pick it... ♪{\i0}\N<span style="style1">-[grunting]{\i0}
+Dialogue: 0,0:00:50.06,0:00:51.85,Default,,0,0,0,,{\i1}♪ Now I got it boomin'{\i0}\N{\i1}Now I got it boomin' ♪{\i0}
+Dialogue: 0,0:00:52.64,0:00:54.97,Default,,0,0,0,,{\i1}♪ Now I got it boomin'{\i0}\N{\i1}Now I got it boomin' ♪{\i0}
+Dialogue: 0,0:00:55.06,0:00:57.39,Default,,0,0,0,,{\i1}♪ Now I got it boomin'{\i0}\N{\i1}Now I got it boomin' ♪{\i0}
+Dialogue: 0,0:00:57.47,0:01:00.18,Default,,0,0,0,,{\i1}♪ The way that I be movin'{\i0}\N{\i1}Boy, I can't be human ♪{\i0}
+Dialogue: 0,0:01:00.26,0:01:01.47,Default,,0,0,0,,{\i1}♪ Still ridin' with the squad ♪{\i0}
+Dialogue: 0,0:01:01.56,0:01:03.94,Default,,0,0,0,,{\i1}♪ Hangin' out the window{\i0}\N{\i1}Screamin'...the other side ♪{\i0}
+Dialogue: 0,0:01:04.01,0:01:06.09,Default,,0,0,0,,{\i1}♪ We gonna hit the city{\i0}\N{\i1}And get lit and catch a vibe ♪{\i0}
+Dialogue: 0,0:01:06.18,0:01:08.60,Default,,0,0,0,,{\i1}♪ Trying to leave with a couple baddies{\i0}\N{\i1}Stickin' to my side ♪{\i0}
+Dialogue: 0,0:01:08.68,0:01:11.31,Default,,0,0,0,,{\i1}♪ Where the fatty body hop{\i0}\N{\i1}We'll kick it like karate chop ♪{\i0}
+Dialogue: 0,0:01:15.97,0:01:17.05,Default,,0,0,0,,{\i1}[slurps]{\i0}
+Dialogue: 0,0:01:25.35,0:01:27.35,Default,,0,0,0,,{\i1}[computer beeping]{\i0}
+Dialogue: 0,0:01:27.93,0:01:29.72,Default,,0,0,0,,{\i1}[barking]{\i0}
+Dialogue: 0,0:01:33.93,0:01:35.47,Default,,0,0,0,,{\i1}Ohm...{\i0}
+Dialogue: 0,0:01:38.85,0:01:40.85,Default,,0,0,0,,{\i1}[whirring]{\i0}
+Dialogue: 0,0:01:42.81,0:01:44.48,Default,,0,0,0,,{\i1}[breathes sharply]{\i0}
+Dialogue: 0,0:01:45.51,0:01:47.30,Default,,0,0,0,,{\i1}[country music playing over radio]{\i0}
+Dialogue: 0,0:01:48.60,0:01:49.60,Default,,0,0,0,,{\i1}[exhales sharply]{\i0}
+Dialogue: 0,0:01:53.01,0:01:54.22,Default,,0,0,0,,{\i1}Hi.{\i0}
+Dialogue: 0,0:02:01.60,0:02:03.39,Default,,0,0,0,,{\i1}[whirring stops]{\i0}
+Dialogue: 0,0:02:06.10,0:02:07.35,Default,,0,0,0,,{\i1}Hm.{\i0}
+Dialogue: 0,0:02:11.18,0:02:12.18,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:02:13.39,0:02:14.56,Default,,0,0,0,,{\i1}What's up with you?{\i0}
+Dialogue: 0,0:02:19.22,0:02:20.39,Default,,0,0,0,,{\i1}Tsk, tsk, tsk.{\i0}
+Dialogue: 0,0:02:20.47,0:02:22.43,Default,,0,0,0,,{\i1}[whining]{\i0}
+Dialogue: 0,0:02:24.51,0:02:27.68,Default,,0,0,0,,{\i1}-[whirring]{\i0}\N{\i1}-You need some energetic healing, buddy.{\i0}
+Dialogue: 0,0:02:28.81,0:02:30.10,Default,,0,0,0,,{\i1}[whirring stops]{\i0}
+Dialogue: 0,0:02:32.39,0:02:33.64,Default,,0,0,0,,{\i1}[growling]{\i0}
+Dialogue: 0,0:02:36.60,0:02:38.35,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:02:38.43,0:02:40.51,Default,,0,0,0,,{\i1}-[dog barking]{\i0}\N{\i1}-[whirring]{\i0}
+Dialogue: 0,0:02:41.56,0:02:43.60,Default,,0,0,0,,{\i1}[gasps] Oh.{\i0}
+Dialogue: 0,0:02:43.68,0:02:44.97,Default,,0,0,0,,{\i1}[whimpering]{\i0}
+Dialogue: 0,0:02:54.18,0:02:55.89,Default,,0,0,0,,{\i1}[man 1 on phone]{\i0}\N<span style="style2">Thanks for calling Vacuubot,{\i0}
+Dialogue: 0,0:02:55.97,0:02:59.47,Default,,0,0,0,,{\i1}purveyors of America's{\i0}\N{\i1}finest automated vacuum cleaners.{\i0}
+Dialogue: 0,0:03:00.43,0:03:02.39,Default,,0,0,0,,{\i1}For English, press one.{\i0}
+Dialogue: 0,0:03:02.76,0:03:05.84,Default,,0,0,0,,{\an8}{\i1}-[man 2 speaks in Spanish on phone]{\i0}\N{\i1}-[keypad beeps]{\i0}
+Dialogue: 0,0:03:05.93,0:03:08.51,Default,,0,0,0,,{\i1}[man 1] {\i0}<span style="style2">You've asked to speak{\i0}\N<span style="style2">{\an8}to a human representative.{\i0}
+Dialogue: 0,0:03:08.60,0:03:12.77,Default,,0,0,0,,{\an8}{\i1}The current wait time{\i0}\N{\i1}is six hours and 14 minutes.{\i0}
+Dialogue: 0,0:03:12.85,0:03:14.52,Default,,0,0,0,,{\an8}{\i1}[scoffs] Seriously?{\i0}
+Dialogue: 0,0:03:14.60,0:03:17.23,Default,,0,0,0,,{\an8}{\i1}If you have a repair query, press one.{\i0}\N{\i1}If you need--{\i0}
+Dialogue: 0,0:03:17.31,0:03:18.52,Default,,0,0,0,,{\i1}Alrighty then,{\i0}
+Dialogue: 0,0:03:18.60,0:03:21.23,Default,,0,0,0,,{\i1}have you tried{\i0}\N{\i1}turning your Vacuubot off and on again?{\i0}
+Dialogue: 0,0:03:23.68,0:03:24.68,Default,,0,0,0,,{\i1}Huh.{\i0}
+Dialogue: 0,0:03:24.76,0:03:25.97,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:03:26.68,0:03:28.47,Default,,0,0,0,,{\i1}Ah. There you are.{\i0}
+Dialogue: 0,0:03:29.60,0:03:30.60,Default,,0,0,0,,{\i1}[electricity crackling]{\i0}
+Dialogue: 0,0:03:30.68,0:03:31.68,Default,,0,0,0,,{\i1}Ow!{\i0}
+Dialogue: 0,0:03:31.76,0:03:33.59,Default,,0,0,0,,{\i1}Our onboard GOLDEN YEARS system{\i0}
+Dialogue: 0,0:03:33.68,0:03:36.60,Default,,0,0,0,,{\i1}tells us you've somehow{\i0}\N{\i1}activated Purge Mode.{\i0}
+Dialogue: 0,0:03:36.68,0:03:39.51,Default,,0,0,0,,{\i1}This feature is designed{\i0}\N{\i1}to eradicate small pests{\i0}
+Dialogue: 0,0:03:39.60,0:03:41.93,Default,,0,0,0,,{\i1}-such as insects, spiders and mice.{\i0}\N<span style="style1">-The hell?{\i0}
+Dialogue: 0,0:03:42.01,0:03:44.05,Default,,0,0,0,,{\i1}But in certain situations, larger prey{\i0}
+Dialogue: 0,0:03:44.14,0:03:45.97,Default,,0,0,0,,{\i1}-like pets and some humans{\i0}\N<span style="style1">-What?{\i0}
+Dialogue: 0,0:03:46.06,0:03:49.60,Default,,0,0,0,,{\i1}could be targeted.{\i0}\N{\i1}We're sorry for any inconvenience.{\i0}
+Dialogue: 0,0:03:49.68,0:03:51.68,Default,,0,0,0,,{\i1}[suspenseful music playing]{\i0}
+Dialogue: 0,0:03:51.76,0:03:52.76,Default,,0,0,0,,{\i1}[gasps, then screams]{\i0}
+Dialogue: 0,0:03:55.35,0:03:57.23,Default,,0,0,0,,{\i1}[panting]{\i0}
+Dialogue: 0,0:04:13.01,0:04:17.89,Default,,0,0,0,,{\i1}If your Vacuubot has decided{\i0}\N{\i1}to purge all living things, press three.{\i0}
+Dialogue: 0,0:04:19.10,0:04:23.10,Default,,0,0,0,,{\i1}To end Purge Mode,{\i0}\N{\i1}you will need to access the options menu.{\i0}
+Dialogue: 0,0:04:23.18,0:04:26.68,Default,,0,0,0,,{\i1}To do that, you will need{\i0}\N{\i1}to distract Vacuubot to get close.{\i0}
+Dialogue: 0,0:04:26.76,0:04:29.59,Default,,0,0,0,,{\i1}We suggest throwing something at it,{\i0}\N{\i1}like a blanket or pet.{\i0}
+Dialogue: 0,0:04:29.68,0:04:33.68,Default,,0,0,0,,{\i1}What in the Bodhisattva is going on here?{\i0}\N{\i1}Are you fucking kidding me?{\i0}
+Dialogue: 0,0:04:33.76,0:04:36.93,Default,,0,0,0,,{\i1}The automated system has detected{\i0}\N{\i1}high levels of profanity.{\i0}
+Dialogue: 0,0:04:37.01,0:04:40.22,Default,,0,0,0,,{\i1}Your bad attitude has been filed{\i0}\N{\i1}in our customer database.{\i0}
+Dialogue: 0,0:04:40.31,0:04:41.60,Default,,0,0,0,,{\i1}[yells]{\i0}
+Dialogue: 0,0:04:43.10,0:04:45.06,Default,,0,0,0,,{\i1}[panting]{\i0}
+Dialogue: 0,0:04:56.51,0:04:57.97,Default,,0,0,0,,{\i1}No.{\i0}
+Dialogue: 0,0:05:09.14,0:05:10.97,Default,,0,0,0,,{\i1}[grunts, then groans]{\i0}
+Dialogue: 0,0:05:14.68,0:05:17.56,Default,,0,0,0,,{\i1}Now then, have you{\i0}\N{\i1}calmed your sassy boots down?{\i0}
+Dialogue: 0,0:05:17.64,0:05:19.52,Default,,0,0,0,,{\i1}-[breathing deeply]{\i0}\N<span style="style2">-If so, press one.{\i0}
+Dialogue: 0,0:05:20.68,0:05:21.60,Default,,0,0,0,,{\i1}That's better.{\i0}
+Dialogue: 0,0:05:21.68,0:05:24.60,Default,,0,0,0,,{\i1}So are you willing to throw your pet{\i0}\N{\i1}at the Vacuubot?{\i0}
+Dialogue: 0,0:05:24.68,0:05:27.35,Default,,0,0,0,,{\an8}{\i1}Press one for yes, two for no.{\i0}
+Dialogue: 0,0:05:27.43,0:05:28.81,Default,,0,0,0,,{\an8}{\i1}What do you mean, "no"?{\i0}
+Dialogue: 0,0:05:28.89,0:05:31.43,Default,,0,0,0,,{\an8}{\i1}It could come down to you or it,{\i0}\N{\i1}and believe this,{\i0}
+Dialogue: 0,0:05:31.51,0:05:34.01,Default,,0,0,0,,{\an8}{\i1}any pet would sacrifice you{\i0}\N{\i1}in an instant.{\i0}
+Dialogue: 0,0:05:34.10,0:05:38.02,Default,,0,0,0,,{\i1}Look into their cold, animal eyes{\i0}\N{\i1}and tell me they wouldn't.{\i0}
+Dialogue: 0,0:05:38.10,0:05:39.85,Default,,0,0,0,,{\i1}Come on, press "yes."{\i0}
+Dialogue: 0,0:05:39.93,0:05:43.60,Default,,0,0,0,,{\i1}-[dramatic music playing]{\i0}\N{\i1}-[whines]{\i0}
+Dialogue: 0,0:05:43.68,0:05:46.51,Default,,0,0,0,,{\i1}Fine, throw whatever you've got{\i0}\N{\i1}over the Vacuubot{\i0}
+Dialogue: 0,0:05:46.60,0:05:50.31,Default,,0,0,0,,{\i1}and while it struggles to be free,{\i0}\N{\i1}zip in close and turn it off.{\i0}
+Dialogue: 0,0:05:51.72,0:05:53.01,Default,,0,0,0,,{\i1}-[doorknob clicks]{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:05:56.35,0:05:57.31,Default,,0,0,0,,{\i1}[whimpers]{\i0}
+Dialogue: 0,0:05:59.64,0:06:01.18,Default,,0,0,0,,{\i1}[growling]{\i0}
+Dialogue: 0,0:06:06.97,0:06:08.26,Default,,0,0,0,,{\i1}[shrieks]{\i0}
+Dialogue: 0,0:06:08.35,0:06:10.10,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:06:15.93,0:06:17.26,Default,,0,0,0,,{\i1}[panting]{\i0}
+Dialogue: 0,0:06:22.35,0:06:23.18,Default,,0,0,0,,{\i1}-[doors lock]{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:06:23.26,0:06:25.68,Default,,0,0,0,,{\i1}Uh-oh. When you attacked your Vacuubot,{\i0}\N{\i1}you activated{\i0}
+Dialogue: 0,0:06:25.76,0:06:27.55,Default,,0,0,0,,{\i1}-its HOME GUARD security mode,{\i0}\N<span style="style1">-"Attacked"?{\i0}
+Dialogue: 0,0:06:27.64,0:06:30.56,Default,,0,0,0,,{\i1}-and it's identified you as a trespasser.{\i0}\N<span style="style1">-You told me to.{\i0}
+Dialogue: 0,0:06:30.64,0:06:35.14,Default,,0,0,0,,{\i1}Vacuubot will classify any area{\i0}\N{\i1}it's cleaned as its personal territory.{\i0}
+Dialogue: 0,0:06:35.22,0:06:37.39,Default,,0,0,0,,{\i1}Has this Vacuubot{\i0}\N{\i1}cleaned your entire home?{\i0}
+Dialogue: 0,0:06:37.47,0:06:39.39,Default,,0,0,0,,{\i1}[humming]{\i0}
+Dialogue: 0,0:06:39.93,0:06:40.93,Default,,0,0,0,,{\i1}[banging]{\i0}
+Dialogue: 0,0:06:41.01,0:06:42.01,Default,,0,0,0,,{\i1}[mouthing] {\i0}<span style="style2">Help!{\i0}
+Dialogue: 0,0:06:42.31,0:06:43.31,Default,,0,0,0,,{\i1}Hm.{\i0}
+Dialogue: 0,0:06:43.39,0:06:46.43,Default,,0,0,0,,{\i1}-Hey, help!{\i0}\N<span style="style2">-Well, it's Vacuubot's house now.{\i0}
+Dialogue: 0,0:06:46.51,0:06:48.22,Default,,0,0,0,,{\i1}We suggest you run.{\i0}
+Dialogue: 0,0:06:48.31,0:06:50.23,Default,,0,0,0,,{\i1}[suspenseful music playing]{\i0}
+Dialogue: 0,0:06:51.18,0:06:52.01,Default,,0,0,0,,{\i1}[dog whimpers]{\i0}
+Dialogue: 0,0:07:22.06,0:07:24.06,Default,,0,0,0,,{\i1}[Vacuubot whirring]{\i0}
+Dialogue: 0,0:07:55.10,0:07:56.77,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:08:03.22,0:08:04.39,Default,,0,0,0,,{\i1}-Have you left yet?{\i0}\N<span style="style1">-[gasps]{\i0}
+Dialogue: 0,0:08:04.47,0:08:06.55,Default,,0,0,0,,{\i1}-When you've reached minimum safe distance{\i0}\N<span style="style1">-Shut up.{\i0}
+Dialogue: 0,0:08:06.64,0:08:09.39,Default,,0,0,0,,{\i1}-from Vacuubot's territory, press one.{\i0}\N<span style="style1">-[whimpering]{\i0}
+Dialogue: 0,0:08:13.22,0:08:15.60,Default,,0,0,0,,{\i1}Fluff and fold, motherfucker!{\i0}
+Dialogue: 0,0:08:16.35,0:08:18.06,Default,,0,0,0,,{\i1}[suspenseful music playing]{\i0}
+Dialogue: 0,0:08:18.14,0:08:19.35,Default,,0,0,0,,{\i1}[grunting]{\i0}
+Dialogue: 0,0:08:19.43,0:08:20.60,Default,,0,0,0,,{\i1}[dog barking]{\i0}
+Dialogue: 0,0:08:25.60,0:08:26.43,Default,,0,0,0,,{\i1}[groans]{\i0}
+Dialogue: 0,0:08:32.51,0:08:33.68,Default,,0,0,0,,{\i1}Damn it.{\i0}
+Dialogue: 0,0:08:38.51,0:08:40.64,Default,,0,0,0,,{\i1}-[shrieks then whimpers]{\i0}\N{\i1}-[Bill] Step aside, ladies.{\i0}
+Dialogue: 0,0:08:51.68,0:08:53.68,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:09:06.10,0:09:07.73,Default,,0,0,0,,{\i1}[electricity crackling]{\i0}
+Dialogue: 0,0:09:28.68,0:09:30.01,Default,,0,0,0,,{\i1}Congratulations,{\i0}
+Dialogue: 0,0:09:30.10,0:09:33.81,Default,,0,0,0,,{\i1}you've stopped the unstoppable{\i0}\N{\i1}killing machine that is Vacuubot.{\i0}
+Dialogue: 0,0:09:33.89,0:09:37.39,Default,,0,0,0,,{\i1}Unfortunately, you can't stay here though.{\i0}\N{\i1}The Vacuubot has forwarded{\i0}
+Dialogue: 0,0:09:37.47,0:09:41.93,Default,,0,0,0,,{\i1}all recorded information about you{\i0}\N{\i1}to every Vacuubot model in operation,{\i0}
+Dialogue: 0,0:09:42.01,0:09:43.05,Default,,0,0,0,,{\i1}[upbeat music playing]{\i0}
+Dialogue: 0,0:09:43.14,0:09:46.64,Default,,0,0,0,,{\i1}all of whom will now hunt you ceaselessly{\i0}\N{\i1}until your DNA{\i0}
+Dialogue: 0,0:09:46.72,0:09:49.18,Default,,0,0,0,,{\i1}has been cleansed{\i0}\N{\i1}from the surface of the planet.{\i0}
+Dialogue: 0,0:09:50.14,0:09:53.31,Default,,0,0,0,,{\i1}This is your life now, to hide and wander.{\i0}
+Dialogue: 0,0:09:53.39,0:09:55.85,Default,,0,0,0,,{\i1}Never a moment's rest{\i0}\N{\i1}in this barren wasteland{\i0}
+Dialogue: 0,0:09:55.93,0:09:57.72,Default,,0,0,0,,{\i1}that is now your existence.{\i0}
+Dialogue: 0,0:09:57.81,0:09:59.81,Default,,0,0,0,,{\i1}[car engine revving]{\i0}
+Dialogue: 0,0:10:03.06,0:10:06.73,Default,,0,0,0,,{\i1}Unless you'd like to purchase a place{\i0}\N{\i1}on the exclusive Vacuubot{\i0}
+Dialogue: 0,0:10:06.81,0:10:08.89,Default,,0,0,0,,{\i1}-termination whitelist.{\i0}\N<span style="style1">-Go to hell.{\i0}
+Dialogue: 0,0:10:12.97,0:10:16.22,Default,,0,0,0,,{\i1}For a special introductory rate,{\i0}\N{\i1}press one.{\i0}
+Dialogue: 0,0:10:35.35,0:10:37.35,Default,,0,0,0,,{\i1}[theme music playing]{\i0}

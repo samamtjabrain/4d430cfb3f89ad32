@@ -1,0 +1,8 @@
+Video URL:
+https://samamtjabrain.github.io/player/?list=https://raw.githubusercontent.com/samamtjabrain/4d430cfb3f89ad32/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://samamtjabrain.github.io/player/?list=https://raw.githubusercontent.com/samamtjabrain/4d430cfb3f89ad32/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/a8540186ce70d4334b05c6c8a7076bb1.ass
